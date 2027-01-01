@@ -1,6 +1,12 @@
 # FABX — Wi-Fi CSI: Body and Field
 [Português](README_PT.md)
 
+
+
+https://github.com/user-attachments/assets/cbce80af-f435-4f49-932f-272e2235cec3
+
+
+
 An artistic research prototype by FabX Art exploring bodily materiality through changes in radio propagation. Two ESP32 devices provide Channel State Information (CSI); Processing translates temporal amplitude variations into a moving sphere and activity graph.
 
 [Watch the demonstration (MP4)](Media/FABX_CSI_DEMO.mp4)
