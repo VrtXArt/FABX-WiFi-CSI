@@ -15,3 +15,9 @@ An artistic research prototype by FabX Art exploring bodily materiality through 
 [Artistic context](Documentacao/CONTEXT_EN.md) · [Technical details](Documentacao/TECHNICAL_EN.md) · [Setup](Documentacao/HOW_TO_EN.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 License intended for original FABX code: GNU GPL v3. Experimental prototype; not a position, identity or reliable occupancy detector. Publication remains subject to source provenance review.
+
+## ESP32 firmware
+
+- [Transmitter](Firmware/csi_send/)
+- [Receiver](Firmware/csi_recv/)
+- [Build instructions](Documentacao/HOW_TO_EN.md)

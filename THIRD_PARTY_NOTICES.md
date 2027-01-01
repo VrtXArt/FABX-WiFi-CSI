@@ -6,3 +6,15 @@
 - WifiSpaceMapper: https://github.com/okupacolossal/WifiSpaceMapper . Historical research reference. The earlier Python-derived detector is excluded from the intended release. R03 uses logarithmic amplitude differences and median/MAD calibration. This distinction does not by itself establish independent authorship of all remaining code; provenance review is required before public distribution.
 
 GPL v3 is intended for FABX-owned code only. Third-party notices and rights remain intact.
+
+## Bundled firmware / Firmwares incluídos
+
+Firmware/csi_send and Firmware/csi_recv contain Espressif
+source files and build configurations under their original terms.
+
+See Firmware/LICENSE and original source notices.
+Automatically managed dependencies are not bundled.
+The ESP32 gain-control dependency includes precompiled
+libraries distributed separately by Espressif.
+
+A licença GPL v3 do FABX não substitui as licenças de terceiros.

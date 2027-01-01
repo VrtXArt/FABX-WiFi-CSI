@@ -1,3 +1,7 @@
 
 /FABX_CSI_RESULTADO_FINAL/
 /build/
+
+# ESP-IDF generated dependencies
+/Firmware/**/managed_components/
+/Firmware/**/build/
